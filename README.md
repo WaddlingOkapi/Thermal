@@ -1,1 +1,30 @@
 # Thermal
+
+Endless glider game. Hold to dive, release to soar, see how far you can get.
+
+**Play it here:** https://waddlingokapi.github.io/Thermal/
+
+Works in any browser, nothing to install. On iPhone, open the link in Safari and use Share > Add to Home Screen if you want it fullscreen like an app.
+
+## Controls
+
+Hold to dive (touch, mouse, or spacebar). Release to swoop back up. M to mute.
+
+Diving builds speed, releasing turns that speed into height. Keep the rhythm going. If you just coast, the headwind wins.
+
+## What's out there
+
+- **Gold beams** are rising air. Fly through them slowly and they carry you up. Some have a line of orbs across the top.
+- **Blue beams** push you down. Bad news when you're low and slow.
+- **Orbs** come in strands. Finish a whole strand without touching sand and your multiplier goes up (to x5). Sand resets it.
+- **Birds** join you when you finish a strand, up to three. They take hits for you, so a storm or dust devil costs a bird instead of your speed.
+- **Gold rings** give you a speed boost, a bit of lift, and a second of immunity.
+- **Storm clouds** zap you. Speed loss, quick stun, multiplier gone.
+- **Dust devils** are wandering sand funnels. They throw you.
+- Past 6,000m, **gusts** sweep the whole screen. You get about a second of warning.
+- Past 7,500m, **sandstorms** chase you. Keep your pace up or get swallowed.
+- At night, **meteors** fall ahead of you. Catch one for 15x your multiplier and a shield.
+
+If your altitude turns blue and starts blinking, you're too high. Descend before a storm spawns in your path. The line drops the deeper you go.
+
+Speed and altitude numbers are top left. Runs end when you roll to a stop, crash into a dune at speed, or lose to a sandstorm. Tap to launch again.
