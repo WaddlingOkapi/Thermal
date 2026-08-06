@@ -17,13 +17,15 @@ Diving builds speed, releasing turns that speed into height. Keep the rhythm goi
 - **Gold beams** are rising air. Fly through them slowly and they carry you up. Some have a line of orbs across the top.
 - **Blue beams** push you down. Bad news when you're low and slow.
 - **Orbs** come in strands. Finish a whole strand without touching sand and your multiplier goes up (to x5). Sand resets it.
-- **Birds** join you when you finish a strand, up to three. They take hits for you, so a storm or dust devil costs a bird instead of your speed.
+- **Birds** join you when you finish a strand, up to three. They take hits for you, so a storm or dust devil costs a bird instead of your speed. Hit the ground with a bird left and it throws you back into the air.
 - **Gold rings** give you a speed boost, a bit of lift, and a second of immunity.
 - **Storm clouds** zap you. Speed loss, quick stun, multiplier gone.
 - **Dust devils** are wandering sand funnels. They throw you.
+- Tailwinds also press you down a little, so ease off to stay level. Headwinds give you some lift, and diving through one cuts the drag.
 - Past 6,000m, **gusts** sweep the whole screen. You get about a second of warning.
 - Past 7,500m, **sandstorms** chase you. Keep your pace up or get swallowed.
-- At night, **meteors** fall ahead of you. Catch one for 15x your multiplier and a shield.
+- At night, **shooting stars** drift down ahead of you. Catch one for 15x your multiplier and a shield.
+- **Meteors** also fall at night, fast and burning. Dodge them or lose a bird.
 
 If your altitude turns blue and starts blinking, you're too high. Descend before a storm spawns in your path. The line drops the deeper you go.
 
